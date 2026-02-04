@@ -1,0 +1,23 @@
+body{
+  background-color: black;
+  color: white;
+}
+
+header{
+   text-align: center;
+   text-decoration: underline;
+}
+
+img{
+  background-color: yellow;
+}
+
+section{
+  form {
+  display: block;
+  margin: 0 auto;      
+  max-width: 400px;
+  padding: 20px;
+}
+
+}
