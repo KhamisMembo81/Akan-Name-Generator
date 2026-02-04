@@ -8,10 +8,10 @@ Akan names are traditional names given to children in Ghana and other West Afric
 
 ## Features
 
-- Input your birth date to automatically determine your birth day
-- Select your gender (Male/Female)
-- Generate your traditional Akan name
-- Simple and intuitive user interface
+- Add your birth date to automatically determine your birth day
+- Select your gender
+- Generate your Akan name
+- Simple and friendly user interface
 
 ## How to Use
 
