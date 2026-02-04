@@ -25,3 +25,23 @@ section{
 p{
   font-size: larger;
 }
+
+button {
+  background-color: yellow;
+  color: black;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #CCCC00;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
