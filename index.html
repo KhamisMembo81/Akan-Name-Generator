@@ -1,32 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <script src="scripts.js" defer></script>
-  <title>Akan name</title>
+    <meta charset="UTF-8">
+    <title>Akan Name Generator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>AKAN NAME GENERATOR</h1>
-    <div id="logo">
-      <img src="https://logos.textgiraffe.com/logos/logo-name/Akan-designstyle-boots-m.png" alt="">
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Header Section -->
+        <div class="header">
+            <h1>Akan Name Generator</h1>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrH54Qgl_GYcn4bHhhK_r0JEVzxMDz_ztVmA&s" alt="">
+            <p>Find out your Akan name based on the day you were born and your gender.</p>
+        </div>
+
+        <!-- Form Section -->
+        <div class="form-section">
+            <form id="akanForm">
+
+                <input type="number" id="day" placeholder="Day (1-31)"><br>
+                <input type="number" id="month" placeholder="Month (1-12)"><br>
+                <input type="number" id="year" placeholder="Year"><br>
+
+         <div class="gender">
+                <label>
+              <input type="radio" name="gender" value="male"> Male
+                </label><br>
+                <label>
+                 <input type="radio" name="gender" value="female"> Female
+                </label><br>
+            </div>
+
+                
+                <button type="submit">Get Akan Name</button><br>
+            </form>
+        </div>
+
+        <!-- Result Section -->
+        <div class="result-section">
+            <h2>Your Akan Name Will Appear Here</h2>
+            <p id="result"></p>
+        </div>
+
     </div>
-    <p>Genrate your Akan Name<p>
-  </header>
-  <section class=".s1">
-     <form id="akanForm"> <br>
-    <label>Day: <input type="number" id="day" min="1" max="31"></label> <br>
-    <label>Month: <input type="number" id="month" min="1" max="12"></label> <br>
-    <label>Year: <input type="number" id="year"></label> <br>
-      Gender:
-      <input type="radio" name="gender" value="male"> Male
-      <input type="radio" name="gender" value="female"> Female
-    </label><br>
-    <button type="button" onclick="showAkanName()">Get Akan Name</button> <br>
-  </form>
-  
-  </section>
+
+    <script src="scripts.js"></script>
 </body>
 </html>
